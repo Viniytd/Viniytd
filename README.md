@@ -18,20 +18,14 @@ Contato: [LinkedIn](https://www.linkedin.com/in/viniciushenrique-silva-045a083a7
 
 ## Projetos
 
-**[Habit Tracker API](https://github.com/Viniytd/habit-tracker)**
+**[Habit Tracker API](https://github.com/Viniytd/habit-tracker-api)**
 API REST full stack para gerenciamento de usuários e hábitos.
 - Backend organizado em camadas: controllers, repositories, routes e schemas
 - Frontend para consumo da API
 - Containerização com Docker
 
-**[Simulador de Filas — Monte Carlo](https://github.com/Viniytd/simulador-filas-monte-carlo)**
+**[Simulador de Filas — Monte Carlo](https://github.com/Viniytd/monte-carlo-queue-simulator)**
 Simulador de sistema de filas M/M/c em Python usando o método de Monte Carlo.
 - Validação dos resultados com base na Lei de Little
 - Relatório técnico com tabelas de resultados
 
----
-
-## Estatísticas
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Viniytd&show_icons=true&theme=default&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Viniytd&layout=compact&hide_border=true)
