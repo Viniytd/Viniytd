@@ -6,7 +6,7 @@ Estudante de Engenharia de Computação na Universidade Federal de Itajubá (UNI
 - Projetista no MakerSpace UNIFEI (corte a laser, impressão 3D, eletrônica e projeto Maker nas Escolas)
 - Buscando oportunidade de estágio em desenvolvimento
 
-Contato: [LinkedIn](https://www.linkedin.com/in/viniciushenrique-silva-045a083a7) · viniytd175@gmail.com
+Contato: [LinkedIn](https://www.linkedin.com/in/vinicius-henrique-silva-045a083a7/) · viniytd175@gmail.com
 
 ---
 
