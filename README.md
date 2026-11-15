@@ -1,6 +1,6 @@
 # Vinicius Henrique Silva
 
-Estudante de Engenharia de Computação na Universidade Federal de Itajubá (UNIFEI), com foco em desenvolvimento backend.
+Estudante de Engenharia de Computação na Universidade Federal de Itajubá (UNIFEI).
 
 - Bacharelado em Engenharia de Computação — UNIFEI
 - Projetista no MakerSpace UNIFEI (corte a laser, impressão 3D, eletrônica e projeto Maker nas Escolas)
