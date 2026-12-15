@@ -12,7 +12,7 @@ Contato: [LinkedIn](https://www.linkedin.com/in/vinicius-henrique-silva-045a083a
 
 ## Stack
 
-`Python` `TypeScript` `Node.js` `C++` `PostgreSQL` `MySQL` `Docker` `HTML` `CSS`
+`Python` `TypeScript` `Node.js` `C++` `PostgreSQL` `MySQL` `Docker` `HTML` `CSS` `JavaScript`
 
 ---
 
